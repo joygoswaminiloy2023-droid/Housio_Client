@@ -1,0 +1,123 @@
+/* =========================================
+   LUXE AI REAL ESTATE - GLOBAL STYLES
+   ========================================= */
+
+@import "tailwindcss";
+
+/* ---- DESIGN TOKENS ---- */
+:root {
+  /* Luxe AI Real Estate Design System Colors */
+  --primary: #FF5E14; /* Primary CTAs, active states, accent badges, highlights */
+  --secondary: #FFFFFF; /* Clean card backgrounds, panel layouts, sheets, modals */
+  --tertiary: #262626; /* High-contrast headings, main body text, clean structural borders */
+  --neutral: #89726B; /* Muted helper text, sub-captions, subtle background tint fills */
+
+  /* Surface colors */
+  --surface: #1a1a1a;
+  --surface-dim: #0f0f0f;
+  --surface-bright: #2d2d2d;
+  --surface-container-lowest: #0a0a0a;
+  --surface-container-low: #141414;
+  --surface-container: #1a1a1a;
+  --surface-container-high: #222222;
+  --surface-container-highest: #2a2a2a;
+
+  /* On-surface colors */
+  --on-surface: #FFFFFF;
+  --on-surface-variant: #CCCCCC;
+
+  /* Primary container colors */
+  --primary-container: #FF5E14;
+  --on-primary: #FFFFFF;
+  --on-primary-container: #FFFFFF;
+
+  /* Accent / glow */
+  --accent-glow: rgba(255, 94, 20, 0.4);
+  --accent-glow-lg: rgba(255, 94, 20, 0.2);
+  --accent-glow-sm: rgba(255, 94, 20, 0.15);
+
+  /* Outline */
+  --outline: #89726B;
+  --outline-variant: #666666;
+
+  /* Error */
+  --error: #FF5E14;
+  --error-container: #3d1a0a;
+
+  --background: #0a0a0a;
+  --foreground: #FFFFFF;
+}
+
+/* ---- BASE STYLES ---- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- ANIMATIONS ---- */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1.0); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.05) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+/* ---- CUSTOM SCROLLBAR ---- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-container-lowest);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--outline-variant);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-container);
+}
+
+/* ---- SELECTION ---- */
+::selection {
+  background: var(--primary-container);
+  color: var(--on-primary);
+}
