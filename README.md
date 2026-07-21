@@ -1,80 +1,80 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fredoka&size=40&duration=3000&pause=1000&color=FF7A59&center=true&vCenter=true&width=700&height=70&lines=%F0%9F%90%BE+Welcome+to+Pawify!;Everything+Your+Pet+Needs+%E2%9D%A4%EF%B8%8F;Shop.+Wag.+Purr.+Repeat." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fredoka&size=38&duration=3000&pause=1000&color=FF5E14&center=true&vCenter=true&width=760&height=70&lines=%F0%9F%8F%A0+Welcome+to+Luxe+AI!;Real+Estate%2C+Redefined+by+Intelligence;AI-Curated.+Verified.+Matched." alt="Typing SVG" />
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="160" />
-<img src="https://media.giphy.com/media/mCRJDo24UvJMA/giphy.gif" width="160" />
-<img src="https://media.giphy.com/media/vFKqfRQjNU1KaR6maq/giphy.gif" width="160" />
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="160" />
+<img src="https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif" width="160" />
+<img src="https://media.giphy.com/media/3o7abAHdYvZdBNnGZq/giphy.gif" width="160" />
 
-### 🐕 The No. 1 Online Pet Shop in Bangladesh 🐈
+### 🏠 Real Estate, Redefined by Intelligence
 
-*Premium food, toys, and accessories from verified vendors — delivered with love.*
+*Luxe AI leverages cutting-edge artificial intelligence to identify, analyze, and surface the world's most exceptional property assets.*
 
-[![Live Demo](https://img.shields.io/badge/🐾_Live_Demo-pawify--cyan.vercel.app-FF7A59?style=for-the-badge)](https://pawify-cyan.vercel.app)
+[![Live Demo](https://img.shields.io/badge/🏠_Live_Demo-luxeai.app-FF5E14?style=for-the-badge)](https://luxeai.app)
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_AI-FF5E14?style=for-the-badge&logo=lightning&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=stripe&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 </div>
 
 ---
 
-## 🐾 About Pawify
+## 🏠 About Luxe AI
 
-Pawify is a full-stack **pet e-commerce marketplace** connecting pet parents with trusted vendors across Bangladesh. It offers same-day delivery in Dhaka, verified vendors, and a wide range of pet food, toys, and accessories — all wrapped in a smooth three-role platform experience.
+Luxe AI is a full-stack **AI-powered real estate platform** connecting buyers, vendors, and admins around verified, intelligently-matched property listings. A conversational AI concierge understands budget, location, and must-haves in plain language, then surfaces real listings that fit — no endless filtering required.
 
 <div align="center">
-<img src="https://media.giphy.com/media/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif" width="300" />
 </div>
 
-> 🐕 *"Everything your pet needs, delivered with love."*
+> 🏠 *"Every listing here has already been walked, verified, and matched by intelligence — before you arrive."*
 
 ---
 
 ## ✨ Features
 
-| 🐶 Feature | Description |
+| 🏠 Feature | Description |
 |---|---|
-| 🛍️ **Multi-Vendor Marketplace** | Verified vendors list and sell pet products directly |
-| 🔐 **Secure Auth** | Better Auth with JWT/JWKS (`jose`) + Google OAuth |
+| 🤖 **AI Concierge** | Groq-powered (`llama-3.3-70b-versatile`) conversational property matching with structured requirement extraction |
+| 🔍 **Progressive Filter Relaxation** | AI widens MongoDB search filters when exact matches are scarce |
 | 👥 **Three-Role System** | User / Vendor / Admin, each with a dedicated dashboard |
-| ✅ **Product Approval Workflow** | Pending → Admin Review → Public Listing |
-| 💳 **Stripe Payments** | Webhook-free confirmation via polling |
-| 📊 **Analytics Dashboards** | Recharts-powered insights for every role |
-| 🚚 **Fast Delivery** | Same-day in Dhaka, 24–48h nationwide |
+| ✅ **Vendor Approval Workflow** | PENDING → APPROVED / REJECTED, enforced via `requireVendor` middleware |
+| 💳 **Stripe Payments** | Full transaction lifecycle with `COMPLETED` status gating |
+| ⭐ **Reviews & Ratings** | Review system unlocked only after a completed transaction |
+| ❤️ **Favorites** | Save properties with live query invalidation |
+| 📊 **Admin Analytics** | Revenue trends, transaction status, payment breakdowns, top vendors |
+| ✍️ **AI Property Descriptions** | Vendors generate polished listing copy from a few key details |
 
 ---
 
-## 🐈 Tech Stack
+## 🏈 Tech Stack
 
 <div align="center">
 
 ```
-Frontend   →  Next.js
-Backend    →  Express.js
-Database   →  MongoDB Atlas
-Auth       →  Better Auth · JWT/JWKS (jose) · Google OAuth
-Payments   →  Stripe (polling-based confirmation)
-Charts     →  Recharts
+Frontend   →  Next.js (housio_client)
+Backend    →  Express.js + TypeScript (housio_server)
+Database   →  MongoDB (native driver)
+AI Engine  →  Groq — llama-3.3-70b-versatile
+Payments   →  Stripe
+Animation  →  GSAP scroll animations
+Deploy     →  Vercel (frontend) + separate host (backend)
 ```
 
 </div>
 
 ---
 
-## 🐾 Role Journeys
-
-<div align="center">
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="220" />
-</div>
+## 🏠 Role Journeys
 
 ```
-🐕 User    → Browse, wishlist, cart, checkout, review products
-🐈 Vendor  → List products, track sales, manage orders
-🐾 Admin   → Approve products, oversee vendors, platform analytics
+🧑 User    → Browse, favorite, chat with AI concierge, purchase, review
+🏢 Vendor  → List properties (AI-assisted descriptions), track sales
+🛡️ Admin   → Approve vendors & properties, monitor revenue & transactions
 ```
 
 ---
@@ -87,16 +87,22 @@ Charts     →  Recharts
 <img src="ui/Home.png" width="800" />
 
 ### 🔐 Sign In
-<img src="ui/login.png" width="800" />
+<img src="ui/Login.png" width="800" />
 
-### 🛍️ Shop
-<img src="ui/Shop.png" width="800" />
+### 🏘️ Property Directory
+<img src="ui/properties.png" width="800" />
 
-### 🐈 Vendor Dashboard
-<img src="ui/Vendor_dashboard.png" width="800" />
+### 🧑 User Dashboard
+<img src="ui/User.png" width="800" />
 
-### 🐾 Admin Dashboard
-<img src="ui/Admin.png" width="800" />
+### 🤖 AI Assistant
+<img src="ui/ai_chat.png" width="800" />
+
+### 🏢 Vendor — Add Property
+<img src="ui/ven.png" width="800" />
+
+### 🛡️ Admin — Sales Analytics
+<img src="ui/admin.png" width="800" />
 
 </div>
 
@@ -106,9 +112,9 @@ Charts     →  Recharts
 
 <div align="center">
 
-### [🐾 Visit Pawify → pawify-cyan.vercel.app](https://pawify-cyan.vercel.app)
+### [🏠 Visit Luxe AI → luxeai.app](https://luxeai.app)
 
-<img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="200" />
+<img src="https://media.giphy.com/media/artj92V8o75VPL7AeQ/giphy.gif" width="200" />
 
 </div>
 
@@ -116,8 +122,6 @@ Charts     →  Recharts
 
 <div align="center">
 
-**Made with 🐾 and lots of ❤️ for pets everywhere**
-
-<img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="120" />
+**Built with 🏠 and a lot of ☕ — real estate, the intelligent way**
 
 </div>
