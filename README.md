@@ -83,27 +83,8 @@ Deploy     →  Vercel (frontend) + separate host (backend)
 
 <div align="center">
 
-### 🏠 Home
-<img src="ui/Home.png" width="800" />
-
-### 🔐 Sign In
-<img src="ui/Login.png" width="800" />
-
-### 🏘️ Property Directory
-<img src="ui/properties.png" width="800" />
-
-### 🧑 User Dashboard
-<img src="ui/User.png" width="800" />
-
-### 🤖 AI Assistant
-<img src="ui/ai_chat.png" width="800" />
-
-### 🏢 Vendor — Add Property
-<img src="ui/ven.png" width="800" />
-
-### 🛡️ Admin — Sales Analytics
-<img src="ui/admin.png" width="800" />
-
+### 🏠 MockUp
+<img src="ui/housio-mockup.png" width="800" />
 </div>
 
 ---
